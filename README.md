@@ -23,3 +23,7 @@ Open `game/index.html` in a desktop browser. That is all.
 ## License
 
 MIT — see `LICENSE`.
+
+[![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/wuchengze088-ai/spot-the-difference-london/rank.svg)
+![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/wuchengze088-ai/spot-the-difference-london/reward.svg)
